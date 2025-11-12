@@ -4,8 +4,7 @@
 Коллекция тестов API для Брейни GO
 
 ## Ссылки
-- **Postman Collection**: [скачать JSON] 
-- **Документация**: https://natamamas33.github.io/api-testing-collection/
+- Документация: https://natamamas33.github.io/api_collection_-_GO/
 
 ## Тесты включают:
 - GET запросы
