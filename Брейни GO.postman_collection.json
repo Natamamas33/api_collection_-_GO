@@ -1,0 +1,6837 @@
+{
+	"info": {
+		"_postman_id": "3429dfa6-9b96-4154-a490-f1d237afc582",
+		"name": "Брейни GO",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "42673957"
+	},
+	"item": [
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "Создать пользователя с логином с цифрами",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \r\n\"email\": \"{{$randomEmail}}\",\r\n  \"name\": \"{{$randomFirstName}}\",\r\n  \"password\": \"{{$randomPassword}}\",\r\n  \"role\": \"owner\",\r\n  \"username\":\"{{$randomUserName}}\" \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_user",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_user"
+							],
+							"query": [
+								{
+									"key": "role",
+									"value": "owner",
+									"description": "Роль пользователя",
+									"disabled": true
+								},
+								{
+									"key": "name",
+									"value": "krabs",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Создать пользователя без роли",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n\r\n  \"email\": \"onerole-test@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"username\": \"brainythebest6\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с ролью employee",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"employee-test@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"brainythebest4\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с несущ. ролью",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"abrakad@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"abrakadabra\",\r\n  \"username\": \"brainythebest5\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с ролью owner",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner-test@brainy.run\",\r\n  \"name\": \"Брейнн\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainythebesty0\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с логином с латиницей",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"latin-test-numbers@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"latinuser1\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином с пробелом",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"username-spaces@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"us er\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином из 1 знака",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"short-login@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"u\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином из 30 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"average@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"thisisconsideredismiddlelength\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином из 100 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"longerlogin@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"ahhshitherewegoagainhereijustwriteyoumystudentsthatilovethatyouarestillhereandreadingthisyouarecrazy\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином из 150 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"evenlongerlogin@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"ahshitherewegoagainhereijustwriteyoumystudentsthatilovethatyouarestillhereandreadingthisyouarecrazyyouarecrazyyouarecrazyyouarecrazyyouarecrazyyouarec\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином с цифрами",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner-test@brainy.run\",\r\n  \"name\": \"Брейнн\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainythebesty0\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином с криллицей",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"cyrillic-username@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"пользователь\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином со смайликом",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner-test@brainy.run\",\r\n  \"name\": \"Брейнн\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainythebesty0\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином из 2 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner-test@brainy.run\",\r\n  \"name\": \"Брейнн\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainythebesty0\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином из 99 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"longlogin@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"ahshitherewegoagainhereijustwriteyoumystudentsthatilovethatyouarestillhereandreadingthisyouarecrazy\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином из 101 символа",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"evenlongerlogin@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\",\r\n  \"username\": \"ahhhshitherewegoagainhereijustwriteyoumystudentsthatilovethatyouarestillhereandreadingthisyouarecrazy\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя без переданного логина",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"evenlongerlogin@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"employee\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином с e-mail соотв. маске",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"validuser@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"validuser\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином с e-mail не соотв. маске",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"invalidemail\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"invalidemail-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя  с e-mail с латиницей",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"valide@mail.ru\",\r\n  \"name\": \"Брейни Латинский\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"latinemail-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с e-mail с цифрами",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"valide2@mail.ru\",\r\n  \"name\": \"Брейни Латиноциферский\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"latin-number-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с e-mail со знаками",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"valid-e3@mail.ru\",\r\n  \"name\": \"Брейни Дефисовый\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"symbols-email-test3\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с e-mail с кириллицей",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"емейл@mail.ru\",\r\n  \"name\": \"Брейни Патриотичный\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"cyrillic-email-test\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с e-mail с пробелами",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"br ainy@mail.ru\",\r\n  \"name\": \"Брейни Про Бельный\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"space-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создания пользователя с E-mail со смайликами",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"brainy😀@mail.ru\",\r\n  \"name\": \"Брейни Улыбастик\",\r\n  \"password\": \"superpassword\",\r\n  \"username\": \"space-emoji-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создания пользователя с минимально допустимым E-mail",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"b@r.a\",\r\n  \"name\": \"Брейни Минимальный\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"minimal-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с E-mail из 30 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"thisisthirtysymbolsemail@ya.ru\",\r\n  \"name\": \"Брейни Тридцать\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"average-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с E-mail из 99 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"thisisverylongemailidontknowwhywehavethisverybiglimitationabcabcabcabcabcabcabcabcabcecd@brainy.run\",\r\n  \"name\": \"Брейни Длинный Емейл\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"long-valid-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с E-mail из 100 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"thisisverylongemailidontknowwhywehavethisverybiglimitationabcabcabcabcabcabcabcabcabcecd@brainy.run\",\r\n  \"name\": \"Брейни Длинный Емейл\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"long-valid-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с E-mail из 101 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"thisisveryverylongemailidontknowwhywehavethisverybiglimitationabcabcabcabcabcabcabcabcabce@brainy.run\",\r\n  \"name\": \"Брейни Длинный Емейл\",\r\n  \"password\": \"superpassword\",\r\n  \"username\": \"long-invalid-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с E-mail из 150 символов",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"email\": \"thisisveryverylongemailidontknowwhywehavethisverybiglimitationabcabcabcabcabcabcabcabcabcepleasekillmeimtiredofwritingthisveryverylongemail@brainy.run\",\r\n  \"name\": \"Брейни Сверхдлинный Емейл\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"longer-invalid-email-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя без переданного E-mail",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"name\": \"Брейни Где Емейл\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"passenger\",\r\n  \"username\": \"whereismyemail-test\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с аватаркой в формате .png",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2025/02/brainy-crush.png\",\r\n  \"email\": \"brainypng@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainypng\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с аватаркой в формате .jpg",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2025/02/photo_2024-02-12_20-08-57-1.jpg\",\r\n  \"email\": \"brainyjpg@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainyjpg\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создание пользователя с аватаркой не в форматах .png/.jpg",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"avatar_url\": \"https://brainy.run/wp-content/uploads/2025/02/photo_2024-02-12_20-08-57-1.pnh\",\r\n  \"email\": \"brainypnh@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainypnh\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя без аватарки",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\": \"brainynoavatar@brainy.run\",\r\n  \"name\": \"Брейни\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainynoavatar\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "Создать пользователя с логином с цифрами",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner-test@brainy.run\",\r\n  \"name\": \"Брейнн\",\r\n  \"password\": \"superpassword\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"brainythebesty0\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"description": "Роль пользователя",
+											"disabled": true
+										},
+										{
+											"key": "name",
+											"value": "krabs",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "Получить пользователя по ID",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/go/get_users",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"get_users"
+							],
+							"query": [
+								{
+									"key": "role",
+									"value": "owner",
+									"description": "Роль пользователя",
+									"disabled": true
+								},
+								{
+									"key": "name",
+									"value": "krabs",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Получить всех пользователей",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/go/get_users",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"get_users"
+							],
+							"query": [
+								{
+									"key": "role",
+									"value": "owner",
+									"description": "Роль пользователя",
+									"disabled": true
+								},
+								{
+									"key": "name",
+									"value": "krabs",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Create user owner-corporation",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \r\n  \"email\": \"owner_babuka@brainy.run\",\r\n  \"name\": \"БабушкаNat\",\r\n  \"password\": \"superpassword333\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"Babukaowner33\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_user",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_user"
+							],
+							"query": [
+								{
+									"key": "role",
+									"value": "owner",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "201 Пользователь корпорации",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner-babuka@brainy.run\",\r\n  \"name\": \"БабушкаN\",\r\n  \"password\": \"superpassword33\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"babukaowner33\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "CREATED",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Server",
+									"value": "nginx/1.26.3"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Mar 2025 19:00:29 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Content-Length",
+									"value": "181"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "http://127.0.0.1:3000"
+								},
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"message\": \"Пользователь успешно создан\",\n    \"user_id\": 219\n}"
+						},
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner-babuka3@brainy.run\",\r\n  \"name\": \"БабушкаNata\",\r\n  \"password\": \"superpassword-33\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"babukaowner-33\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "CREATED",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Server",
+									"value": "nginx/1.26.3"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Mar 2025 19:21:43 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Content-Length",
+									"value": "181"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "http://127.0.0.1:3000"
+								},
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"message\": \"Пользователь успешно создан\",\n    \"user_id\": 220\n}"
+						},
+						{
+							"name": "200 Create user owner-corporation",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner_babuka@brainy.run\",\r\n  \"name\": \"БабушкаNat\",\r\n  \"password\": \"superpassword333\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"Babukaowner33\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Create user passenger-corporation",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner_babuka6@brainy.run\",\r\n  \"name\": \"БабушкаN\",\r\n  \"password\": \"superpassword333\",\r\n  \"role\": \"passeger\",\r\n  \"username\": \"babukapasseger2\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": "{\r\n    \"message\": \"Пользователь успешно создан\",\r\n    \"user_id\": 274\r\n}"
+						},
+						{
+							"name": "400 Create user employee-corporation Copy",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \r\n  \"email\": \"owner_babuka6@brainy.run\",\r\n  \"name\": \"БабушкаN\",\r\n  \"password\": \"superpassword333\",\r\n  \"role\": \"passeger\",\r\n  \"username\": \"babukapasseger2\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_user",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_user"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "owner",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": "{\r\n    \"message\": \"Пользователь успешно создан\",\r\n    \"user_id\": 274\r\n}"
+						}
+					]
+				},
+				{
+					"name": "200 Create user2 owner corp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \r\n  \"email\": \"babukacorow32@nata.ru\",\r\n  \"name\": \"BabukaNata--\",\r\n  \"password\": \"superpassn3\",\r\n  \"role\": \"owner\",\r\n  \"username\": \"megababukaN.corporation33\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_user",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_user"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"auth": {
+				"type": "basic",
+				"basic": [
+					{
+						"key": "password",
+						"value": "{{student_password}}",
+						"type": "string"
+					},
+					{
+						"key": "username",
+						"value": "{{student_login}}",
+						"type": "string"
+					}
+				]
+			},
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"exec": [
+							""
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Create corporation",
+			"item": [
+				{
+					"name": "200 Name with the requirements ok",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorp\",\r\n  \"owner_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_corporation",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_corporation"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "200 Name Cyrillic",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.бабукакорп\",\r\n  \"owner_id\": 2\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name latin",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"mega.babukacorp\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name 3dot",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babuka.corp.\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Name with numbers",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babuka33corp\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Name with symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babuka_corp\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name with 1 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"b\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name 2 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"b.\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name 30 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name 50 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuuфыфыафыакееddddfdgdg\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name 99 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuuфыфыафыакееddddfdgdgвфвфвфdsadadadadadassssssnananaaan...ghghafgafgaf\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Name 100 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuuфыфыафыакееddddfdgdgвфвфвфdsadadadadadassssssnananaaan...ghghafgafgafi\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Name 101 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"ммега.babukacorpbbbbbbbbbbbbuuuфыфыафыакееddddfdgdgвфвфвфdsadadadadadassssssnananaaan...ghghafgafgafig\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Name 130 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorp\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Name with gap",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babuka corp\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Name with smily",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babuka👍corp\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Name empty",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Ешь свои фрукты, Спортакус. Мы уже победили!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "200 Descripti norm ok",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"description\": \"Могучая сила!=Moguchaia sila!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_corporation",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_corporation"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "200 Description with 1 smiley",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"✌️\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Description 499 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Стереотипное мышление в копирайтинге преследует нас повсюду. Коснулось оно и текстов “О компании”, сделав этот достаточно интересный вид контента слишком ограниченным.Оглядитесь! Не меньше половины сайтов со статьями “О нас” выглядят почти одинаково: простыня текста и много громких слов. Finita. А кто вообще сказал, что эталонный пример текста “О компании” должен выглядеть однообразно?  Беда в том, что многие копирайтеры вкупе с заказчиками просто не хотят себя утруждать. И пишут  не очень плохо.\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Description 501 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Стереотипное мышление в копирайтинге преследует нас повсюду. Коснулось оно и текстов “О компании сделав этот достаточно интересный вид контента слишком ограниченным. Оглядитесь! Не меньше половины сайтов со статьями “О нас” выглядят почти одинаково: простыня текста и много громких слов. Finita. А кто вообще сказал, что эталонный пример текста “О компании” должен выглядеть однообразно?  Беда в том, что многие копирайтеры, вкупе с заказчиками просто не хотят себя утруждать. И пишут  не очень плохо...\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Description empty",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Description 500 symbol",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Стереотипное мышление в копирайтинге преследует нас повсюду. Коснулось оно и текстов “О компании”, сделав этот достаточно интересный вид контента слишком ограниченным. Оглядитесь! Не меньше половины сайтов со статьями “О нас” выглядят почти одинаково: простыня текста и много громких слов. Finita. А кто вообще сказал, что эталонный пример текста “О компании” должен выглядеть однообразно?  Беда в том, что многие копирайтеры вкупе с заказчиками просто не хотят себя утруждать. И пишут  не очень плохо.\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 one key is missing in the description",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Могучая сила!=Moguchaia sila!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "200 Logo jpg/jpeg",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"description\": \"Могучая сила!=Moguchaia sila!\",\r\n  \"logo_url\": \"https://storage.yandexcloud.net/brainy.run/Web%20%20Manual/Projects/candidate5.jpeg\",\r\n  \"name\": \"мега.babukacorp\",\r\n  \"owner_id\": 219\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_corporation",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_corporation"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "200 Logo png",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Могучая сила!=Moguchaia sila!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2024/05/candidate2.png\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "400 Logo iIncorrect extension",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Могучая сила!=Moguchaia sila!\",\r\n  \"logo_url\": \"https://docs.google.com/document/d/147-VX4WPy2Xy4rEqD_yNor14830iHgbULs7D16lFBhY/edit?tab=t.0\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						},
+						{
+							"name": "200 Logo empty",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"description\": \"Могучая сила!=Moguchaia sila!\",\r\n  \"logo_url\": \"https://brainy.run/wp-content/uploads/2025/01/robbie.jpg\",\r\n  \"name\": \"мега.babukacorpbbbbbbbbbbbbuuu\",\r\n  \"owner_id\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{URL}}/go/create_corporation",
+									"host": [
+										"{{URL}}"
+									],
+									"path": [
+										"go",
+										"create_corporation"
+									]
+								}
+							},
+							"_postman_previewlanguage": null,
+							"header": null,
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "200 Create my corporation",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"description\": \"Я здесь и это тоже моя победа!\",\r\n  \"logo_url\": \"https://storage.yandexcloud.net/brainy.run/Web%20%20Manual/Projects/candidate5.jpeg\",\r\n  \"name\": \"megababukaN.corporation33\",\r\n  \"owner_id\": 301\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_corporation",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_corporation"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"auth": {
+				"type": "basic",
+				"basic": [
+					{
+						"key": "password",
+						"value": "113355Nata",
+						"type": "string"
+					},
+					{
+						"key": "username",
+						"value": "babuka33",
+						"type": "string"
+					}
+				]
+			},
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"exec": [
+							""
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Ships",
+			"item": [
+				{
+					"name": "200 Add Ship type 4",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"corporation_id\": 348,\r\n  \"description\": \"Слушай, я хочу, чтобы ты взял его. Я имею в виду, возьми его! Тебе понадобится вся помощь, которую ты сможешь получить – а это самый быстрый корабль на флоте!\",\r\n  \"name\": \"Тысячелетний сокол\",\r\n  \"type_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_ship",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_ship"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add Ship type 3",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"corporation_id\": 348,\r\n  \"description\": \"Вперед с комфортом\",\r\n  \"name\": \"Космолайнер\",\r\n  \"type_id\": 3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_ship",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_ship"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add Ship type 2",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"corporation_id\": 348,\r\n  \"description\": \"К далеким планетам быстро и удобно\",\r\n  \"name\": \"Космокрейсер\",\r\n  \"type_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_ship",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_ship"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add Ship type 1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"corporation_id\": 348,\r\n  \"description\": \"Легкий как бабочка\",\r\n  \"name\": \"Космопчелка\",\r\n  \"type_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_ship",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_ship"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add Ship type 5",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"corporation_id\": 348,\r\n  \"description\": \"Вперед к далеким планетам\",\r\n  \"name\": \"Максикрейсер\",\r\n  \"type_id\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_ship",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_ship"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add Ship type 10",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"corporation_id\": 348,\r\n  \"description\": \"Вперед к далеким планетам\",\r\n  \"name\": \"Максикрейсер\",\r\n  \"type_id\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_ship",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_ship"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add Ship type one name",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"corporation_id\": 348,\r\n  \"description\": \"Вперед с комфортом\",\r\n\r\n  \"type_id\": 9\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_ship",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_ship"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Get ships corporation_id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/get_ships/348",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"get_ships",
+								"348"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Get ship types",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/get_ship_types",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"get_ship_types"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Destination - Пункты назначения",
+			"item": [
+				{
+					"name": "200 Add destination Scorpio",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Scorpio\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_destination",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_destination"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add destination one name",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_destination",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_destination"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add destination Alba",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Alba\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_destination",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_destination"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add deatination Kraken",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Kraken\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_destination",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_destination"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add destination Tora",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Tora\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_destination",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_destination"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Get destination",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/go//get_destinations",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"",
+								"get_destinations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Get destination",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go//get_destinations",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"",
+								"get_destinations"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Route - Маршруты",
+			"item": [
+				{
+					"name": "400 Add route 0",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0,\r\n  \"from_id\": 2,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 0.09",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0.09,\r\n  \"from_id\": 2,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add route 0.09 one distance",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n \r\n  \"from_id\": 2,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add route 0.09 id 1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0.09,\r\n  \"from_id\": 1,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 0.1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0.1,\r\n  \"from_id\": 1,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 0.11",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0.11,\r\n  \"from_id\": 1,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 0.13",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0.13,\r\n  \"from_id\": 1,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 0.33",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0.33,\r\n  \"from_id\": 1,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 0.34",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 0.34,\r\n  \"from_id\": 1,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 3",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 3,\r\n  \"from_id\": 2,\r\n  \"to_id\": 3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 4.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 3,\r\n  \"from_id\": 2,\r\n  \"to_id\": 3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 5",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 5,\r\n  \"from_id\": 1,\r\n  \"to_id\": 3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 5.1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 5.1,\r\n  \"from_id\": 1,\r\n  \"to_id\": 3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 6.6",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 6.6,\r\n  \"from_id\": 3,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add  route 9.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 10,\r\n  \"from_id\": 2,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add  route 10",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 10,\r\n  \"from_id\": 3,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add  route 10.1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 10,\r\n  \"from_id\": 2,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 33.3",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 33.3,\r\n  \"from_id\": 3,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 99",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 99,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 99.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 99.9,\r\n  \"from_id\": 4,\r\n  \"to_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 100",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 100,\r\n  \"from_id\": 4,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 100.1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 100.1,\r\n  \"from_id\": 4,\r\n  \"to_id\": 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 130",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 130,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 333.3",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 333.3,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 1000",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 1000,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 1999.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 1999.9,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 2000",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 2000,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 2000.1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 2000.1,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 6666.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 6666.9,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 9999.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 9999.9,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 10000",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 10000,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 10000.1",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 10000.1,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add route 1573.3",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"distance\": 1573.3,\r\n  \"from_id\": 1,\r\n  \"to_id\": 4\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/create_route",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"create_route"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Get routes",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/go//get_routes",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"",
+								"get_routes"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Trip-Рейсы",
+			"item": [
+				{
+					"name": "200 Add trip сокол",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-03\",\r\n  \"route_id\": 24,\r\n  \"ship_id\": 12\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip космолайнер 10000",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-03\",\r\n  \"route_id\": 29,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip космолайнер 6666.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-03\",\r\n  \"route_id\": 31,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip космолайнер 9999.9",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-03\",\r\n  \"route_id\": 28,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  0.09 пчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-13\",\r\n  \"route_id\": 64,\r\n  \"ship_id\": 21\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  0.1 пчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-13\",\r\n  \"route_id\": 65,\r\n  \"ship_id\": 21\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  0.11 пчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-13\",\r\n  \"route_id\": 67,\r\n  \"ship_id\": 21\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  0.13 пчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-13\",\r\n  \"route_id\": 67,\r\n  \"ship_id\": 21\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  0.33 пчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-13\",\r\n  \"route_id\": 94,\r\n  \"ship_id\": 21\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  0.34 пчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-13\",\r\n  \"route_id\": 86,\r\n  \"ship_id\": 21\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  3 пчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 68,\r\n  \"ship_id\": 21\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip  3 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 68,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 4.9 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 69,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 5 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 70,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 5.1 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 71,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 6.6 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 72,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 9.9 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 73,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 10 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 74,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 10.1 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 75,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 33.3 крейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-14\",\r\n  \"route_id\": 76,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 33.3 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 76,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 99.9 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 76,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 100 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 79,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 100.1 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 83,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 333.3 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 83,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 9999.9 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 90,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 10000 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 92,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 10000.1 лайнер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-15\",\r\n  \"route_id\": 60,\r\n  \"ship_id\": 19\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 10 экспресс",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-16\",\r\n  \"route_id\": 74,\r\n  \"ship_id\": 11\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 100 экспресс",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-16\",\r\n  \"route_id\": 79,\r\n  \"ship_id\": 11\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 1000 экспресс",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-16\",\r\n  \"route_id\": 84,\r\n  \"ship_id\": 11\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 1000 type 5",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-20\",\r\n  \"route_id\": 84,\r\n  \"ship_id\": 60\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 1999.9 экспресс",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-16\",\r\n  \"route_id\": 87,\r\n  \"ship_id\": 11\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 2000 экспресс",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-16\",\r\n  \"route_id\": 88,\r\n  \"ship_id\": 11\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip 2000.1 экспресс",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-16\",\r\n  \"route_id\": 88,\r\n  \"ship_id\": 11\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add trip",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-04-03\",\r\n  \"route_id\": 10,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Add trip космокрейсер",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2325-06-03\",\r\n  \"route_id\": 17,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add trip bad data",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2025-04-03\",\r\n  \"route_id\": 10,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "400 Add trip bad id",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"date\": \"2025-04-03\",\r\n  \"route_id\": 10,\r\n  \"ship_id\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/add_trip",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"add_trip"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Get trips corp_id 348",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/go/get_trips/348",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"get_trips",
+								"348"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Edit trip cost id 33 cсокол",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<EditTripCostRequest>\r\n\t<newCost>117975</newCost>\r\n\t<tripId>33</tripId>\r\n</EditTripCostRequest>",
+							"options": {
+								"raw": {
+									"language": "xml"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/edit_trip_cost",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"edit_trip_cost"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "200 Edit trip cost id 34 космопчелка",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "113355Nata",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "babuka33",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<EditTripCostRequest>\r\n\t<newCost>1</newCost>\r\n\t<tripId>34</tripId>\r\n</EditTripCostRequest>",
+							"options": {
+								"raw": {
+									"language": "xml"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/go/edit_trip_cost",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"go",
+								"edit_trip_cost"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
